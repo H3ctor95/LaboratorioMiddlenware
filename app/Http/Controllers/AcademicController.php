@@ -8,6 +8,8 @@ class AcademicController extends Controller
 {
     public function index(): JsonResponse
     {
+
+
         return response()->json([
             'courses' => [
                 [
